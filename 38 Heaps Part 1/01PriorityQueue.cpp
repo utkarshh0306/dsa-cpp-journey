@@ -11,5 +11,14 @@ int main(){
     pq.push(10);
 
     cout<<pq.top();
+
+    priority_queue<int , vector<int> , greater<int>> q;
+
+    q.push(19);
+    q.push(1);
+    q.push(9);
+    q.push(10);
+
+    cout<<q.top();
     return 0;
 }
